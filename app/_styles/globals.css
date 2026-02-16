@@ -1,0 +1,65 @@
+@import "tailwindcss";
+@layer theme, base, components, utilities;
+
+@theme {
+  --color-hue1-50: #e1e8ef;
+  --color-hue1-100: #d4dee7;
+  --color-hue1-200: #b7c7d7;
+  --color-hue1-300: #99b0c7;
+  --color-hue1-400: #7c99b6;
+  --color-hue1-500: #5e82a6;
+  --color-hue1-600: #4c6b8a;
+  --color-hue1-700: #3c546c;
+  --color-hue1-800: #2c3d4f;
+  --color-hue1-900: #1b2631;
+  --color-hue1-950: #141c24;
+
+  --color-hue16-50: #faf5f0;
+  --color-hue16-100: #f4ece1;
+  --color-hue16-200: #e8d6bf;
+  --color-hue16-300: #ddc2a2;
+  --color-hue16-400: #d2af84;
+  --color-hue16-500: #c69963;
+  --color-hue16-600: #b78343;
+  --color-hue16-700: #926835;
+  --color-hue16-800: #6c4d28;
+  --color-hue16-900: #4b351b;
+  --color-hue16-950: #382814;
+  /* --color-hue16-100: lab(50 5 5); */
+}
+
+@layer components {
+  .spinner {
+    margin: 3.2rem auto 1.6rem;
+    width: 60px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 8px solid theme("colors.hue16.900");
+    border-right-color: theme("colors.hue16.200");
+    animation: rotate 1s infinite linear;
+  }
+
+  .spinner-mini {
+    margin: 0;
+    width: 20px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 2px solid theme("colors.hue1.200");
+    border-right-color: transparent;
+    animation: rotate 1s infinite linear;
+  }
+
+  @keyframes rotate {
+    to {
+      transform: rotate(1turn);
+    }
+  }
+}
+
+/* For data picker */
+.rdp {
+  --rdp-cell-size: 32px !important;
+  --rdp-accent-color: theme("colors.hue16.500") !important;
+  --rdp-background-color: theme("colors.hue16.600") !important;
+  margin: 0 !important;
+}
