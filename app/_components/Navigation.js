@@ -26,6 +26,14 @@ export default async function Navigation() {
             Contact
           </Link>
         </li>
+        <li>
+          <Link
+            href="/service"
+            className="hover:text-accent-400 transition-colors flex items-center gap-4"
+          >
+            Service
+          </Link>
+        </li>
       </ul>
     </nav>
   );
