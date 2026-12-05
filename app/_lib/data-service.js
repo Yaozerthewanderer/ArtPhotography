@@ -9,7 +9,7 @@ export async function getShootingArt() {
 
   if (error) {
     console.error(error);
-    throw new Error("Paintings could not be loaded");
+    throw new Error("images could not be loaded");
   }
 
   return data;
