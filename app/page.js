@@ -1,6 +1,4 @@
-import Link from "next/link";
 import Image from "next/image";
-import Navigation from "./_components/Navigation";
 import santamonicahomepage from "@/public/santamonicahomepage.jpg";
 
 export default function Page() {

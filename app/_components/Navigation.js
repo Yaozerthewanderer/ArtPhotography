@@ -2,8 +2,8 @@ import Link from "next/link";
 
 export default async function Navigation() {
   return (
-    <nav className="z-10 text-xl">
-      <ul className="flex flex-col gap-[1rem] ">
+    <nav className="z-10 text-xl w-full">
+      <ul className="flex flex-row justify-end items-center gap-4 md:flex-col md:items-start md:gap-[1rem]">
         <li>
           <Link
             href="/portfolio"
@@ -16,15 +16,16 @@ export default async function Navigation() {
         <li>
           <Link
             href="/contact"
-            className="hover:text-accent-400 transition-colors flex items-center gap-4"
+            className="hover:text-accent-400 transition-colors"
           >
             Contact
           </Link>
         </li>
+
         <li>
           <Link
             href="/service"
-            className="hover:text-accent-400 transition-colors flex items-center gap-4"
+            className="hover:text-accent-400 transition-colors"
           >
             Service
           </Link>
