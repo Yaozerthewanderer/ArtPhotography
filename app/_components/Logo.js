@@ -4,7 +4,7 @@ function Logo() {
   return (
     <Link href="/" className="flex items-center gap-4 z-10 shrink-0">
       <span className="text-xl font-semibold text-black my-3.5 whitespace-nowrap">
-        YAO SHOOT ART
+        YAO SHOOTS ART
       </span>
     </Link>
   );

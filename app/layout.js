@@ -12,8 +12,8 @@ const Josefin = Josefin_Sans({
 
 export const metadata = {
   title: {
-    template: "%s / I SHOOT ART NYC",
-    default: "I SHOOT ART NYC",
+    template: "%s / YAO SHOOTS ART ",
+    default: "I SHOOT ART IN NYC",
   },
   description: "Professional Art Documentation in New York City",
 };
