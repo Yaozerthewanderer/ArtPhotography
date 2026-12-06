@@ -5,7 +5,7 @@ export default async function Page() {
   const paintings = await getShootingArt();
 
   return (
-    <div className="relative w-full h-[65vh] min-h-[350px] md:contents">
+    <div className="relative w-full h-[65vh] min-h-[350px] xl:contents">
       <Marquee data={paintings} />
     </div>
   );

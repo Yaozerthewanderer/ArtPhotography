@@ -1,4 +1,4 @@
-import Contact from "../_components/Contact";
+import ContactForm from "../_components/ContactForm";
 
 export const metadata = {
   title: "Contact",
@@ -7,5 +7,5 @@ export const metadata = {
 //Refresh everyday
 
 export default async function Page() {
-  return <Contact />;
+  return <ContactForm />;
 }

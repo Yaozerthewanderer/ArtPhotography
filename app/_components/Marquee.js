@@ -101,7 +101,7 @@ function Marquee({ data = [] }) {
         type="button"
         onClick={prevSlide}
         aria-label="Previous image"
-        className="text-[2.5rem] absolute left-2 md:left-[-5%] top-[95%] -translate-y-1/2 md:-translate-x-1/2 cursor-pointer z-10 focus:outline-none"
+        className="text-[2.5rem] absolute left-2 xl:left-[-5%] top-[95%] -translate-y-1/2 xl:-translate-x-1/2 cursor-pointer z-10 focus:outline-none"
       >
         <BiChevronLeft className="transition-transform duration-300 hover:scale-110" />
       </button>
@@ -111,7 +111,7 @@ function Marquee({ data = [] }) {
         type="button"
         onClick={nextSlide}
         aria-label="Next image"
-        className="text-[2rem] absolute left-12 md:left-[-1%] top-[95%] -translate-y-1/2 md:-translate-x-1/2 cursor-pointer z-10 focus:outline-none"
+        className="text-[2rem] absolute left-12 xl:left-[-1%] top-[95%] -translate-y-1/2 xl:-translate-x-1/2 cursor-pointer z-10 focus:outline-none"
       >
         <CgChevronRight className="transition-transform duration-300 hover:scale-110" />
       </button>
